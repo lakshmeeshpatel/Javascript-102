@@ -119,9 +119,26 @@ console.log([...friendsChars, ...bbtChars]);
 let sitcomChars2 = [...bbtChars, ...friendsChars];
 
 
-console.log(sitcomChars2);
+console.log(sitcomChars2)
 
 
+
+let myarray = [1, 2, 3, 4, [5, 6, [7, 8], 9], 10];
+
+console.log(myarray.flat(2));
+
+
+
+console.log(Array.isArray(myarray));
+
+console.log(Array.isArray("Myself"));
+
+
+let myArray6 = "Wolverine";
+
+let myArray7 = Array.from(myArray6)
+
+console.log(myArray7);
 
 
 
