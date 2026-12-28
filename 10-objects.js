@@ -131,7 +131,62 @@ let obj10 = [
 ]
 
 
+const Sym = Symbol("111")
+
+
+let obj77 = {
+    [Sym] : "121"
+}
+
+
+
+
+
+
+
+
 
 console.log(obj10[0].series);
 
 
+console.log(obj77[Sym]);
+
+
+
+console.log(obj6.hasOwnProperty("name3"));
+
+let course = {
+    courseInstructor : "Hitesh"
+}
+
+
+
+const { courseInstructor : instructor } = course;
+
+console.log(instructor );
+
+
+
+Object.freeze(course);
+
+course.instructor = "Panish"
+
+
+
+console.log(course);
+
+
+let sym2 =  Symbol(1)
+
+
+let obj66 = {
+[sym2] : 365
+
+
+
+}
+
+
+
+
+console.log(obj66[sym2]);
