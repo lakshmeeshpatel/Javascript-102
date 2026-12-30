@@ -1,28 +1,28 @@
-"use strict" // treats as newer version of javascript
-
-console.log(3
-    +
-    
-    3) // Unreadble code
-
-    
-
-console.log(3 + 3);
+let a = "ABC";
+let b = 21;
+let c = true;
+let d;
+let e = null;
+let f = 1234n
+let g = Symbol("bss")
 
 
+//Non prim
+
+
+let h = [1, 2, 3, 4];  //array
+let i = function () {
+    console.log("Hello")                       // function
+}
 
 
 
 
-// Primitive data types
-
-
-let accountName = "Harvey spector";
-let accountId = 123456;
-let accountActive = true;
-let accountHolders;
-let accountValue = null;
-let accountMoney = 123456n;
+//object
+let j = {
+    a: 1,
+    b : 2
+}
 
 
 

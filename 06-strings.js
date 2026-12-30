@@ -1,75 +1,67 @@
-let name1 = String("Hello");
+const name = "    Mukeesh    ";
+const age = 50;
+
+const name2 = "Health"
+
+console.log(`The name of the user is ${name} and their age is ${age}`);
+
+// string methods
+
+console.log(name.length);
+console.log(name.charAt(2));
+console.log(name.__proto__);
+console.log(name[2]);
+console.log(name.indexOf("k"));
+console.log(name.includes("a"));
+console.log(name.includes(1));
+console.log(name.replace("e", "i"));
+console.log(name.replaceAll("e", "i"));
+console.log(name.lastIndexOf("e"));
+console.log(name.toUpperCase());
+console.log(name.toLowerCase());
+console.log(name.toLowerCase().concat(name.toUpperCase()));
+console.log(name.padStart(20, 10));
+console.log(name.padEnd(20, "mukhesh"));
+console.log(name.trim());
+console.log(name.trimStart());
+console.log(name.trimEnd());
+console.log(name2.split(" "));
+console.log(name2.split("e"));
+console.log(name2.slice(0, 3));
+console.log(name2.slice(0, name2.length - 1));
+console.log(name2.slice(3, 0));
+console.log(name2.slice(-4, -2));
+console.log(name2.slice(-4, 3));
+console.log(name2.slice(-4, 1));
+console.log(name2.substring(0, 3));
+console.log(name2.substring(3, 0));
+console.log(name2.substring(-4, -2));
+console.log(name2.substring(-4, 2));
+console.log(name2.substring(-4));
+console.log(name2.startsWith(("H")));
+console.log(name2.endsWith(("y")));
 
 
-console.log(name1);
+let name3 = new String("Akash");
 
-
-
-
-
-
-
-
-let name2 = new String("Hiteshh");
-
-
-console.log(name2);
-
-
-console.log(name2.__proto__);
-console.log(name2.slice(-2, -5));
-console.log(name2.slice(5, 2));
-console.log(name2.substring(5, 2));
-console.log(name2.substring(-2, -5));
-
-
-
-let name3 = "     chaudhary       " ;
-console.log(name3.trim());
-console.log(name3.trimEnd());
-
-
-
-
-
-console.log(name2.split(""));
-
-
-console.log(name2.indexOf("H"));
-
-console.log(name2.split("t"));
-
-console.log(name2.includes("h"));
-
-console.log(name2.lastIndexOf("h"));
-
-
-
-console.log(name2.charAt(5));
-
-console.log(name2.length);
-
-console.log(name2.concat(name3));
-
-
-console.log(name2.toLowerCase());
-
-
-console.log(name2.toUpperCase());
-
-
-console.log(name2.split(""));
-
-
-
-let name4 = "555";
-
-
-console.log(name4.toString());
+console.log(name3);
 
 
 
 
+
+
+
+
+
+
+
+
+
+
+        
+
+    ;
 
 
 

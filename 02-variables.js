@@ -1,22 +1,34 @@
-const accountId = 123456;
-const accountEmail = "abc@gmail.com";
-const accountPassword = "Thomas123";
-  //accountCity = "Bangalore"; - dont use this because while exporting the automatic strict type doesnt parse the variable without key words
+let name = "Bro";
+const name2 = "Bro2";
+var name3 = "Bro3";
 
 
-//console.log(accountCity);
+//All variables are function scoped they cant be accesed outside function but the function can access if the variables are delared outside
+
+// var is re declarable and re assignable
+//let is re assignable but not redeclarable
+//const is neither redeclarable or reassignable
+
+
+if (name3 === "Bro3") {
+  var name3 = "Code"
+}
+
+
+console.log(name); // o/p is code2 because it is only block scoped when a variable is declared inside the block or it's gloal scope
+// suppose
+
+if (name === "Bro") {
+  let name = "Code"
+}
+
+console.log(name);
 
 
 
-console.log(accountId);
-
-
-let accountAdress;  // Undefined
 
 
 
 
-// variables shouldnt start with a number / any special character or keyword other than $ sign 
 
-
-
+console.log(name3); // o/p is Code because  var isnt block scoped;

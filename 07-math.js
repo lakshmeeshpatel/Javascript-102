@@ -1,70 +1,46 @@
-let a = 50; 
-let b = 50.365;
-let c = 84.2134;
+let num = 100;
+num = String(num);
+
+console.log(num.length);
 
 
-console.log(Math.pow(a, 2));
-console.log(Math.sqrt(16));
-console.log(Math.max(a, b, c));
-console.log(Math.min(a, b, c));
-console.log(Math.sign(-2));
-console.log(Math.round(b));
-console.log(Math.floor(c));
-console.log(Math.ceil(b));
-console.log(Math.sign(a));
-console.log(Math.cos(b));
-console.log(Math.tan(c));
-console.log(Math.trunc(a, 2));
-console.log(Math.PI);
+let num2 = 523.654
+let num3 = 412.032
+let num4 = 789.321
+let num5 = 123456789
 
 
 
-//numbers arithmetic
+console.log(Math.ceil(num2));
+console.log(Math.floor(num2));
+console.log(num2.toPrecision(2));
+console.log(num2.toFixed(2));
+console.log(num5.toLocaleString('en-In'))
+console.log(num5.toLocaleString())
 
 
-let d = 20;
-d = d + 20;
-d++;
-d += 5;
-++d;
-console.log(d);
-
-
-
-let e = 77;
-e -= 5;
-e = e - 5;
-e--;
---e;
-console.log(e);
+console.log(Math.round(num2));
+console.log(Math.sign(num2));
+console.log(Math.abs(num2));
+console.log(Math.max(num2, num4, num5));
+console.log(Math.min(num2, num4, num5));
+console.log(Math.sqrt( num5));
+console.log(Math.pow(5, 2));
+console.log(Math.sign(num2));
+console.log(Math.cos(num2));
+console.log(Math.tan(num2));
 
 
 
 
-let f = 88;
-f *= 8;
-f = f * 8;
-console.log(f);
+//Random num gen
+
+let min = 50
+let max = 100
+let randomNum = Math.floor(Math.random() * (max - min + 1) + min)
 
 
-let g = 99;
-g = g / 2;
-g /= 2;
-console.log(g);
-
-
-let i = 66;
-i = i % 2; // remainder 
-console.log(i);
-
-
-let j = 88;
-j = j % 3;
-console.log(j);
-
-
-
-
+console.log(randomNum);
 
 
 
