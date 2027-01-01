@@ -88,4 +88,79 @@ console.log(Array.of(array3, array4, array5));
 
 
 
+let array7 = [1, 2,[3, 4]];
+console.log(array7[2][1]);
+
+
+let array8 = [1, 2, [3, 4]];
+let array9 = [...array8];
+console.log(array9);
+array9[1] = 77;
+
+console.log(array9);
+console.log(array8);
+
+array9[2][1] = 88;
+
+console.log(array9);
+console.log(array8);
+
+
+let array10 = [1, 2, [3, 4]];
+let array11 = structuredClone(array10);
+console.log(array11);
+
+
+array11[2][1] = 99;
+console.log(array10);
+console.log(array11);
+
+
+//let array = [1 , 2 , 3 , [ 4 , 5 ] , 6 ,7  , [ 8 , 9, [10, 11] ] ,10 ]
+
+
+let array77 = array.flat(1);
+
+console.log(array77);
+
+
+
+let array111 = [1];
+
+console.log(Array.isArray(array111));
+
+
+let string3 = "Buffalo"; 
+
+
+console.log(Array.from(string3));
+
+console.log(Array.of(string3));
+
+
+console.log(Array.of(string3 , 100 , "10000" , [20000]));
+
+
+
+
+
+
+console.log();
+console.table(["Hello World", "Hi", 1]);
+let array = ["Hello World", "Hi", [1,5 ,[6 ,7]], 2];
+console.table(array);
+console.log(array[2][2][1]);
+console.log(array[3]);
+
+
+
+let a = 10;
+let b = 20; 
+let xb  = "Shoes";
+
+
+
+console.table([a, b, xb]);
+
+console.table({ a, b, xb });
 
