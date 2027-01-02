@@ -15,7 +15,7 @@ console.log(obj);
 
 
 
-JSON.stringify(obj) // - converts an object to a JSON string
+console.log(JSON.stringify(obj)) // - converts an object to a JSON string
 
 const data = {
     color: "blue",
